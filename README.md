@@ -74,6 +74,9 @@ The APK is attached to the [v1.6.0 GitHub Release](https://github.com/xsrazy/mus
     <td align="center" valign="top" width="34%"><img src="docs/screenshots/accounts.png" alt="MuseSpace accounts" width="100%"></td>
     <td align="center" valign="top" width="33%"><img src="docs/screenshots/backup.png" alt="MuseSpace backup" width="100%"></td>
   </tr>
+<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/account-actions.png" alt="MuseSpace account-actions" width="100%"></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/add-account.png" alt="MuseSpace add-account" width="100%"></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/chat.png" alt="MuseSpace chat" width="100%"></td></tr>
+<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/notifications.png" alt="MuseSpace notifications" width="100%"></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/reset-schedule.png" alt="MuseSpace reset-schedule" width="100%"></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/backup-files.png" alt="MuseSpace backup-files" width="100%"></td></tr>
+<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/auto-approve.png" alt="MuseSpace auto-approve" width="100%"></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/settings.png" alt="MuseSpace settings" width="100%"></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/security.png" alt="MuseSpace security" width="100%"></td></tr>
   <tr>
     <td align="center" valign="top" width="33%"><strong>Dashboard</strong><br>Tokens, status, reset schedule</td>
     <td align="center" valign="top" width="34%"><strong>Accounts</strong><br>Search, labels, pin, sleep</td>
