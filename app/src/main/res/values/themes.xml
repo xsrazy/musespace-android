@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light parent so dialogs never render black. No opening
+         screen: the system splash is a plain background.
+         Build 87: status and navigation bars are transparent
+         because every live screen is edge-to-edge and pads
+         itself by the window insets; a fixed bar colour here
+         banded against the shell gradient (and Android 15
+         forces transparency anyway). The matching variants
+         under values-night, values-v31 and values-night-v31
+         still carry fixed colours and must be mirrored. -->
+    <style name="Theme.MuseMultiAccount" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#008BF5</item>
+        <item name="colorPrimaryDark">#006EDC</item>
+        <item name="colorAccent">#008BF5</item>
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

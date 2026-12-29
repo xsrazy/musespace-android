@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ splash API (build 56): plain light blue
+         background with a blank icon, no logo. The splash is a
+         static theme value, so it cannot read the stored accent
+         colour at launch; the design accent family is used. Build 87: bars transparent like
+         values/, edge-to-edge screens pad by insets. -->
+    <style name="Theme.MuseMultiAccount" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#008BF5</item>
+        <item name="colorPrimaryDark">#006EDC</item>
+        <item name="colorAccent">#008BF5</item>
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:windowSplashScreenBackground">#D6EEFF</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_blank</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">#D6EEFF</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

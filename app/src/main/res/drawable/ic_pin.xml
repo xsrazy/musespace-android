@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <!-- Pushpin redrawn for precision next to the 14.5sp card name:
+         the glyph bounding box (x 7.2..16.8, y 4.5..19.5) is exactly
+         centred on the viewport centre (12,12), so when the view is
+         centred on the text line the pin is centred too. The old
+         glyph ran y 3.5..21 with its head massed at the top and a
+         long thin stem, so it floated above the name's optical
+         centre and read as misaligned. Stroke 2.0 keeps the outline
+         clean at 14dp. -->
+    <path android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF000000" android:strokeWidth="2"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M8.6,4.5h6.8l-0.9,4.9 2.3,2.8a1,1 0 0 1 -0.8,1.5H8a1,1 0 0 1 -0.8,-1.5L9.5,9.4z" />
+    <path android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF000000" android:strokeWidth="2"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M12,13.7V19.5" />
+</vector>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Blank splash icon (build 56): same colour as the splash
+     background so Android 12+ shows no logo on launch. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#D6EEFF" />
+</shape>

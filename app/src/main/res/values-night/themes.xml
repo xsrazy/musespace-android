@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark system theme: plain dark splash background, no logo. Build 87: bars transparent like
+         values/, edge-to-edge screens pad by insets. -->
+    <style name="Theme.MuseMultiAccount" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#008BF5</item>
+        <item name="colorPrimaryDark">#006EDC</item>
+        <item name="colorAccent">#008BF5</item>
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

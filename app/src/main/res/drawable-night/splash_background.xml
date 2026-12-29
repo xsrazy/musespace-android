@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- System splash background, dark system theme: plain dark
+     blue gradient matching the app dark palette, no logo. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:startColor="#0E1B2A"
+        android:centerColor="#0A141F"
+        android:endColor="#0D1826"
+        android:angle="315" />
+</shape>

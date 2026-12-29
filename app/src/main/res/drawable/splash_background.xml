@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- System splash background only (build 56): plain light blue
+     1.6.0 gradient, no logo, never black. There is no opening
+     screen; the app goes straight to the main shell. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:startColor="#E8F6FF"
+        android:centerColor="#C4E4FC"
+        android:endColor="#E2F3FF"
+        android:angle="315" />
+</shape>

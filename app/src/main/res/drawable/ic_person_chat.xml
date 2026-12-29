@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <!-- Buka chat, opsi 8: orang + bubble. Person outline with
+         a 2dp stroke, filled chat bubble with three dot holes. -->
+    <path android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF000000" android:strokeWidth="2"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M7.5,11.2a3.2,3.2 0,1 0,0 -6.4,3.2 3.2,0 0,0 0,6.4zM2.8,20.5c0.6,-3.2 2.4,-4.8 4.7,-4.8s4.1,1.6 4.7,4.8" />
+    <path android:fillColor="#FF000000"
+        android:fillType="evenOdd"
+        android:pathData="M15.2,3.5L20,3.5a2,2 0,0 1,2 2L22,9a2,2 0,0 1,-2 2L17.2,11L14.6,14L14.8,11L15.2,11a1.7,1.7 0,0 1,-1.7 -1.7L13.5,5.2a1.7,1.7 0,0 1,1.7 -1.7zM15.05,7.2a0.75,0.75 0,1 0,1.5 0a0.75,0.75 0,1 0,-1.5 0zM17.05,7.2a0.75,0.75 0,1 0,1.5 0a0.75,0.75 0,1 0,-1.5 0zM19.05,7.2a0.75,0.75 0,1 0,1.5 0a0.75,0.75 0,1 0,-1.5 0z" />
+</vector>

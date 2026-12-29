@@ -1,0 +1,43 @@
+*.iml
+.gradle/
+local.properties
+build/
+app/build/
+.idea/
+.kotlin/
+
+# Signing material: never commit.
+keystore.properties
+keystore/
+*.keystore
+*.jks
+
+# APKs live in the apk/ archive folder in the tree (owner's order, 7 Dec 2026);
+# stray APKs elsewhere stay ignored.
+*.apk
+!apk/*.apk
+
+# Local tooling and design scratch, not part of the app source.
+.venv/
+__pycache__/
+mockup-*
+contoh/
+contoh-font.*
+/fonts/
+rec*/
+record*.py
+shot*.py
+refs/
+
+# Build-session scratch and private working data.
+hidden_files/
+icon-check-*.png
+logo-check-*.png
+icon-preview.*
+logo-scale-preview*.jpg
+musespace-impor-*.json
+icon-fix*.png
+logo-fix-check.png
+saran-*
+local-repo/
+musespace-impor-*.zip

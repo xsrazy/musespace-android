@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Muse blue of the v1.2 logo artwork; the adaptive-icon
+         foreground is the full-bleed logo bitmap, this colour only
+         shows where a launcher mask crops past the artwork. -->
+    <color name="launcher_background">#0082FB</color>
+</resources>

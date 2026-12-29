@@ -1,0 +1,81 @@
+plugins {
+    id("com.android.application")
+    id("org.jetbrains.kotlin.android")
+}
+
+// Release signing comes from keystore.properties in the project root
+// (created locally, git-ignored). If the file is missing the release
+// build is left unsigned so debug workflows keep working.
+def keystorePropsFile = rootProject.file("keystore.properties")
+def keystoreProps = new Properties()
+if (keystorePropsFile.exists()) {
+    keystoreProps.load(new FileInputStream(keystorePropsFile))
+}
+
+android {
+    namespace = "tech.musespace.app"
+    compileSdk = 35
+
+    // AGP 8 no longer generates BuildConfig unless asked.
+    buildFeatures {
+        buildConfig = true
+    }
+
+    defaultConfig {
+        applicationId = "tech.musespace.app"
+        // API 28 is the floor because WebView.setDataDirectorySuffix()
+        // does not exist below it, and per-account profiles depend on it.
+        minSdk = 28
+        targetSdk = 35
+        versionCode = 103
+        versionName = "1.6.0"
+    }
+
+    signingConfigs {
+        release {
+            if (keystorePropsFile.exists()) {
+                storeFile = rootProject.file(keystoreProps["storeFile"])
+                storePassword = keystoreProps["storePassword"]
+                keyAlias = keystoreProps["keyAlias"]
+                keyPassword = keystoreProps["keyPassword"]
+            }
+            // Side-loaded APKs are parsed by many different installers.
+            // Keep the broadly compatible v1/v2/v3 schemes enabled;
+            // v4 needs a separate .idsig file, so it stays off.
+            enableV1Signing = true
+            enableV2Signing = true
+            enableV3Signing = true
+            enableV4Signing = false
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled = false
+            if (keystorePropsFile.exists()) {
+                signingConfig = signingConfigs.release
+            }
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+}
+
+dependencies {
+    implementation("androidx.appcompat:appcompat:1.7.0")
+    implementation("androidx.activity:activity:1.9.0")
+    implementation("androidx.swiperefreshlayout:swiperefreshlayout:1.1.0")
+    // Build 74: document-start JavaScript untuk kait
+    // identity email pola ldjx7 (lihat UsageReader).
+    implementation("androidx.webkit:webkit:1.12.1")
+}
