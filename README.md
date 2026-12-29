@@ -70,44 +70,24 @@ The APK is attached to the [v1.6.0 GitHub Release](https://github.com/xsrazy/mus
 
 <table width="100%">
   <tr>
-    <td align="center" valign="top" width="33%"><img src="docs/screenshots/dashboard.png" alt="MuseSpace dashboard" width="100%"></td>
-    <td align="center" valign="top" width="34%"><img src="docs/screenshots/accounts.png" alt="MuseSpace accounts" width="100%"></td>
-    <td align="center" valign="top" width="33%"><img src="docs/screenshots/backup.png" alt="MuseSpace backup" width="100%"></td>
+    <td align="center" valign="top" width="33.33%"><img src="docs/screenshots/dashboard.png" alt="MuseSpace dashboard" width="100%"><br><strong>Dashboard</strong><br>Tokens, status, reset schedule</td>
+    <td align="center" valign="top" width="33.33%"><img src="docs/screenshots/accounts.png" alt="MuseSpace accounts" width="100%"><br><strong>Accounts</strong><br>Search, labels, pin, sleep</td>
+    <td align="center" valign="top" width="33.33%"><img src="docs/screenshots/backup.png" alt="MuseSpace backup" width="100%"><br><strong>Backup</strong><br>Export, import, encrypted sessions</td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="33%"><strong>Dashboard</strong><br>Tokens, status, reset schedule</td>
-    <td align="center" valign="top" width="34%"><strong>Accounts</strong><br>Search, labels, pin, sleep</td>
-    <td align="center" valign="top" width="33%"><strong>Backup</strong><br>Export, import, encrypted sessions</td>
+    <td align="center" valign="top" width="33.33%"><img src="docs/screenshots/account-actions.png" alt="MuseSpace account actions" width="100%"><br><strong>Account actions</strong><br>Pin, sleep, lock, and more</td>
+    <td align="center" valign="top" width="33.33%"><img src="docs/screenshots/add-account.png" alt="MuseSpace add account" width="100%"><br><strong>Add account</strong><br>Sign in once, session stays separate</td>
+    <td align="center" valign="top" width="33.33%"><img src="docs/screenshots/chat.png" alt="MuseSpace chat" width="100%"><br><strong>Chat</strong><br>Full muse.ai in its own session</td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="33%"><img src="docs/screenshots/account-actions.png" alt="MuseSpace account actions" width="100%"></td>
-    <td align="center" valign="top" width="34%"><img src="docs/screenshots/add-account.png" alt="MuseSpace add account" width="100%"></td>
-    <td align="center" valign="top" width="33%"><img src="docs/screenshots/chat.png" alt="MuseSpace chat" width="100%"></td>
+    <td align="center" valign="top" width="33.33%"><img src="docs/screenshots/notifications.png" alt="MuseSpace notifications" width="100%"><br><strong>Notifications</strong><br>Reply alerts, no unread counters</td>
+    <td align="center" valign="top" width="33.33%"><img src="docs/screenshots/reset-schedule.png" alt="MuseSpace reset schedule" width="100%"><br><strong>Reset schedule</strong><br>Know when every limit resets</td>
+    <td align="center" valign="top" width="33.33%"><img src="docs/screenshots/backup-files.png" alt="MuseSpace backup files" width="100%"><br><strong>Backup files</strong><br>Manage exported backups</td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="33%"><strong>Account actions</strong><br>Pin, sleep, lock, and more</td>
-    <td align="center" valign="top" width="34%"><strong>Add account</strong><br>Sign in once, session stays separate</td>
-    <td align="center" valign="top" width="33%"><strong>Chat</strong><br>Full muse.ai in its own session</td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="33%"><img src="docs/screenshots/notifications.png" alt="MuseSpace notifications" width="100%"></td>
-    <td align="center" valign="top" width="34%"><img src="docs/screenshots/reset-schedule.png" alt="MuseSpace reset schedule" width="100%"></td>
-    <td align="center" valign="top" width="33%"><img src="docs/screenshots/backup-files.png" alt="MuseSpace backup files" width="100%"></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="33%"><strong>Notifications</strong><br>Reply alerts, no unread counters</td>
-    <td align="center" valign="top" width="34%"><strong>Reset schedule</strong><br>Know when every limit resets</td>
-    <td align="center" valign="top" width="33%"><strong>Backup files</strong><br>Manage exported backups</td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="33%"><img src="docs/screenshots/auto-approve.png" alt="MuseSpace auto approve" width="100%"></td>
-    <td align="center" valign="top" width="34%"><img src="docs/screenshots/settings.png" alt="MuseSpace settings" width="100%"></td>
-    <td align="center" valign="top" width="33%"><img src="docs/screenshots/security.png" alt="MuseSpace security" width="100%"></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="33%"><strong>Auto approve</strong><br>Per account, off by default</td>
-    <td align="center" valign="top" width="34%"><strong>Settings</strong><br>Themes, security, app state</td>
-    <td align="center" valign="top" width="33%"><strong>Security</strong><br>PIN, locks, and security history</td>
+    <td align="center" valign="top" width="33.33%"><img src="docs/screenshots/auto-approve.png" alt="MuseSpace auto approve" width="100%"><br><strong>Auto approve</strong><br>Per account, off by default</td>
+    <td align="center" valign="top" width="33.33%"><img src="docs/screenshots/settings.png" alt="MuseSpace settings" width="100%"><br><strong>Settings</strong><br>Themes, security, app state</td>
+    <td align="center" valign="top" width="33.33%"><img src="docs/screenshots/security.png" alt="MuseSpace security" width="100%"><br><strong>Security</strong><br>PIN, locks, and security history</td>
   </tr>
 </table>
 
