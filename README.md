@@ -68,16 +68,16 @@ The APK is attached to the [v1.6.0 GitHub Release](https://github.com/xsrazy/mus
 
 ## Screenshots
 
-<table>
+<table width="100%">
   <tr>
-    <td align="center"><img src="docs/screenshots/dashboard.png" alt="MuseSpace dashboard" width="260"></td>
-    <td align="center"><img src="docs/screenshots/accounts.png" alt="MuseSpace accounts" width="260"></td>
-    <td align="center"><img src="docs/screenshots/backup.png" alt="MuseSpace backup" width="260"></td>
+    <td align="center" valign="top" width="33%"><img src="docs/screenshots/dashboard.png" alt="MuseSpace dashboard" width="100%"></td>
+    <td align="center" valign="top" width="34%"><img src="docs/screenshots/accounts.png" alt="MuseSpace accounts" width="100%"></td>
+    <td align="center" valign="top" width="33%"><img src="docs/screenshots/backup.png" alt="MuseSpace backup" width="100%"></td>
   </tr>
   <tr>
-    <td align="center"><strong>Dashboard</strong><br>Tokens, status, reset schedule</td>
-    <td align="center"><strong>Accounts</strong><br>Search, labels, pin, sleep</td>
-    <td align="center"><strong>Backup</strong><br>Export, import, encrypted sessions</td>
+    <td align="center" valign="top" width="33%"><strong>Dashboard</strong><br>Tokens, status, reset schedule</td>
+    <td align="center" valign="top" width="34%"><strong>Accounts</strong><br>Search, labels, pin, sleep</td>
+    <td align="center" valign="top" width="33%"><strong>Backup</strong><br>Export, import, encrypted sessions</td>
   </tr>
 </table>
 
