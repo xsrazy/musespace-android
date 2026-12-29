@@ -68,6 +68,10 @@ The APK is attached to the [v1.6.0 GitHub Release](https://github.com/xsrazy/mus
 
 ## Screenshots
 
+<p align="center">
+  <img src="docs/screenshots/website-desktop.png" alt="MuseSpace website on desktop" width="100%">
+</p>
+
 <table width="100%">
   <tr>
     <td align="center" valign="top" width="33%"><img src="docs/screenshots/dashboard.png" alt="MuseSpace dashboard" width="100%"></td>
