@@ -209,33 +209,27 @@ $ANDROID_HOME/build-tools/35.0.0/apksigner verify --print-certs app-release.apk
 
 ## FAQ
 
-<details>
-<summary><strong>Does MuseSpace store my accounts on a server?</strong></summary>
+### Does MuseSpace store my accounts on a server?
 
-No. Account data and sessions stay on your phone. Backups are files you export yourself.
+> No. Account data and sessions stay on your phone. Backups are files you export yourself.
 
-</details>
+---
 
-<details>
-<summary><strong>Can a backup move my signed-in sessions to a new phone?</strong></summary>
+### Can a backup move my signed-in sessions to a new phone?
 
-Yes, optionally. Tick "Include sessions", set a password, and the backup is encrypted. Keep that file private.
+> Yes, optionally. Tick "Include sessions", set a password, and the backup is encrypted. Keep that file private.
 
-</details>
+---
 
-<details>
-<summary><strong>What is auto approve?</strong></summary>
+### What is auto approve?
 
-An optional per-account setting, off by default. Sensitive categories stay locked until you enable them yourself.
+> An optional per-account setting, off by default. Sensitive categories stay locked until you enable them yourself.
 
-</details>
+---
 
-<details>
-<summary><strong>Is MuseSpace affiliated with Meta?</strong></summary>
+### Is MuseSpace affiliated with Meta?
 
-No. MuseSpace is an independent open-source project.
-
-</details>
+> No. MuseSpace is an independent open-source project.
 
 ## Contributing
 
